@@ -1,0 +1,6 @@
+{
+	"required": true,
+	"package": "com.example.treasurecoords.mixin",
+	"client": ["ClientPacketListenerMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

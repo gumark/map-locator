@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "treasurecoords",
+	"version": "${version}",
+	"name": "Treasure Coords",
+	"description": "Shows the world coordinates of the X on buried treasure and other exploration maps.",
+	"authors": [
+		"Treasure Coords"
+	],
+	"license": "GPL-3.0-only",
+	"icon": "assets/treasurecoords/icon.png",
+	"environment": "client",
+	"mixins": ["treasurecoords.client.mixins.json"],
+	"entrypoints": {
+		"client": [
+			"com.example.treasurecoords.TreasureCoordsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
